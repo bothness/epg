@@ -54,6 +54,7 @@
   <channel site="mytelly.co.uk" site_id="1946/talking-pictures-tv" lang="en" xmltv_id="TalkingPicturesTV.uk@SD">Talking Pictures TV</channel>
   <channel site="mytelly.co.uk" site_id="1977/now-rock" lang="en" xmltv_id="NOWRock.uk@SD">NOW Rock</channel>
   <channel site="mytelly.co.uk" site_id="2041/blaze" lang="en" xmltv_id="Blaze.uk@SD">Blaze</channel>
+  <channel site="mytelly.co.uk" site_id="2086/sky-sports-football" lang="en" xmltv_id="SkySportsFootball.uk@SD">Sky Sports Football</channel>
   <channel site="mytelly.co.uk" site_id="2116/sanskar" lang="en" xmltv_id="SanskarUK.in@SD">Sanskar</channel>
   <channel site="mytelly.co.uk" site_id="2156/bbc-two-northern-ireland-hd" lang="en" xmltv_id="BBCTwo.uk@NorthernIrelandHD">BBC Two Northern Ireland HD</channel>
   <channel site="mytelly.co.uk" site_id="2232/bbc-scotland" lang="en" xmltv_id="BBCScotland.uk@SD">BBC Scotland</channel>
@@ -118,6 +119,7 @@
   <channel site="sky.com" site_id="GB#5701" lang="en" xmltv_id="S4C.uk@SD">S4C</channel>
   <channel site="sky.com" site_id="GB#3355" lang="en" xmltv_id="SangatTV.uk@SD">Sangat</channel>
   <channel site="sky.com" site_id="GB#1307" lang="en" xmltv_id="SkySportsF1.uk@SD">SkySp F1</channel>
+  <channel site="sky.com" site_id="GB#3848" lang="en" xmltv_id="SkySportsFootball.uk@SD">SkySp F'ball</channel>
   <channel site="sky.com" site_id="GB#1314" lang="en" xmltv_id="SkySportsNews.uk@SD">SkySp News</channel>
   <channel site="sky.com" site_id="GB#1348" lang="en" xmltv_id="SkySportsNews.uk@SD">SkySp News</channel>
   <channel site="sky.com" site_id="GB#4211" lang="en" xmltv_id="SkySportsNews.uk@SD">SkySp News</channel>
