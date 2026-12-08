@@ -34,11 +34,9 @@
   <channel site="mytelly.co.uk" site_id="742/bbc-four" lang="en" xmltv_id="BBCFour.uk@UK">BBC Four</channel>
   <channel site="mytelly.co.uk" site_id="935/bbc-three" lang="en" xmltv_id="BBCThree.uk@SD">BBC Three</channel>
   <channel site="mytelly.co.uk" site_id="1076/eurosport-2" lang="en" xmltv_id="Eurosport2.fr@UK">Eurosport 2</channel>
-  <channel site="mytelly.co.uk" site_id="1288/together-tv" lang="en" xmltv_id="TogetherTV.uk@SD">Together TV</channel>
   <channel site="mytelly.co.uk" site_id="1402/tiny-pop" lang="en" xmltv_id="TinyPop.uk@SD">Tiny Pop</channel>
   <channel site="mytelly.co.uk" site_id="1403/pop" lang="en" xmltv_id="Pop.uk@SD">Pop</channel>
   <channel site="mytelly.co.uk" site_id="1511/cnbc-uk" lang="en" xmltv_id="CNBCUK.uk@SD">CNBC UK</channel>
-  <channel site="mytelly.co.uk" site_id="1545/tiny-pop-1" lang="en" xmltv_id="TinyPop.uk@Plus1">Tiny Pop +1</channel>
   <channel site="mytelly.co.uk" site_id="1558/bbc-red-button-1" lang="en" xmltv_id="BBCRedButton1.uk@SD">BBC Red Button 1</channel>
   <channel site="mytelly.co.uk" site_id="1660/pbs-america" lang="en" xmltv_id="PBSAmerica.uk@SD">PBS America</channel>
   <channel site="mytelly.co.uk" site_id="1670/sky-sports-f1" lang="en" xmltv_id="SkySportsF1.uk@SD">Sky Sports F1</channel>
@@ -50,8 +48,8 @@
   <channel site="mytelly.co.uk" site_id="1849/cbbc-hd" lang="en" xmltv_id="CBBC.uk@HD">CBBC HD</channel>
   <channel site="mytelly.co.uk" site_id="1850/cbeebies-hd" lang="en" xmltv_id="CBeebies.uk@HD">CBeebies HD</channel>
   <channel site="mytelly.co.uk" site_id="1915/now-80s" lang="en" xmltv_id="Now80s.uk@SD">NOW 80s</channel>
+  <channel site="mytelly.co.uk" site_id="1916/clubland-tv" lang="en" xmltv_id="ClublandTV.uk@SD">Clubland TV</channel>
   <channel site="mytelly.co.uk" site_id="1917/now-70s" lang="en" xmltv_id="Now70s.uk@SD">NOW 70s</channel>
-  <channel site="mytelly.co.uk" site_id="1946/talking-pictures-tv" lang="en" xmltv_id="TalkingPicturesTV.uk@SD">Talking Pictures TV</channel>
   <channel site="mytelly.co.uk" site_id="1977/now-rock" lang="en" xmltv_id="NOWRock.uk@SD">NOW Rock</channel>
   <channel site="mytelly.co.uk" site_id="2041/blaze" lang="en" xmltv_id="Blaze.uk@SD">Blaze</channel>
   <channel site="mytelly.co.uk" site_id="2086/sky-sports-football" lang="en" xmltv_id="SkySportsFootball.uk@SD">Sky Sports Football</channel>
@@ -62,7 +60,6 @@
   <channel site="mytelly.co.uk" site_id="2257/qvc-extra" lang="en" xmltv_id="QVCExtra.uk@SD">QVC Extra</channel>
   <channel site="mytelly.co.uk" site_id="2259/qvc-style" lang="en" xmltv_id="QVCStyle.uk@SD">QVC Style</channel>
   <channel site="mytelly.co.uk" site_id="2339/gb-news" lang="en" xmltv_id="GBNews.uk@SD">GB News</channel>
-  <channel site="mytelly.co.uk" site_id="2351/thats-tv" lang="en" xmltv_id="ThatsTV.uk@SD">That's TV</channel>
   <channel site="mytelly.co.uk" site_id="2365/bbc-one-east-midlands-hd" lang="en" xmltv_id="BBCOne.uk@EastMidlandsHD">BBC One East Midlands HD</channel>
   <channel site="mytelly.co.uk" site_id="2366/bbc-one-london-hd" lang="en" xmltv_id="BBCOne.uk@LondonHD">BBC One London HD</channel>
   <channel site="mytelly.co.uk" site_id="2367/bbc-one-north-east-cumbria-hd" lang="en" xmltv_id="BBCOne.uk@NorthEastCumbriaHD">BBC One North East & Cumbria HD</channel>
@@ -94,6 +91,7 @@
   <channel site="sky.com" site_id="GB#2078" lang="en" xmltv_id="CBBC.uk@HD">CBBC HD</channel>
   <channel site="sky.com" site_id="GB#2088" lang="en" xmltv_id="CBeebies.uk@HD">CBeebies HD</channel>
   <channel site="sky.com" site_id="GB#3815" lang="en" xmltv_id="ChannelS.uk@SD">CHSTV</channel>
+  <channel site="sky.com" site_id="GB#4505" lang="en" xmltv_id="ClublandTV.uk@SD">Clubland TV</channel>
   <channel site="sky.com" site_id="GB#1235" lang="en" xmltv_id="DeenTV.uk@SD">Deen TV</channel>
   <channel site="sky.com" site_id="GB#3111" lang="en" xmltv_id="EmanChannel.uk@SD">Eman Channel</channel>
   <channel site="sky.com" site_id="GB#4404" lang="en" xmltv_id="FaithWorldTV.uk@SD">Faith World TV</channel>
@@ -125,17 +123,11 @@
   <channel site="sky.com" site_id="GB#4211" lang="en" xmltv_id="SkySportsNews.uk@SD">SkySp News</channel>
   <channel site="sky.com" site_id="GB#1343" lang="en" xmltv_id="SkySportsNFL.uk@SD">SkySp Action</channel>
   <channel site="sky.com" site_id="GB#4408" lang="en" xmltv_id="TakbeerTV.uk@SD">Takbeer TV</channel>
-  <channel site="sky.com" site_id="GB#5252" lang="en" xmltv_id="TalkingPicturesTV.uk@SD">TalkingPictures</channel>
   <channel site="sky.com" site_id="GB#2902" lang="en" xmltv_id="talkSPORT.uk@SD">talkSPORT</channel>
   <channel site="sky.com" site_id="GB#3109" lang="en" xmltv_id="TBNUK.uk@SD">TBN UK</channel>
-  <channel site="sky.com" site_id="GB#1017" lang="en" xmltv_id="ThatsTV.uk@SD">That's TV</channel>
-  <channel site="sky.com" site_id="GB#1872" lang="en" xmltv_id="TogetherTV.uk@SD">Together</channel>
   <channel site="sky.com" site_id="GB#1142" lang="en" xmltv_id="TrueCrime.uk@SD">TRUE CRIME</channel>
   <channel site="sky.com" site_id="GB#3352" lang="en" xmltv_id="TrueCrime.uk@SD">TRUE CRIME</channel>
-  <channel site="sky.com" site_id="GB#5426" lang="en" xmltv_id="TVOne.uk@SD">TV One</channel>
   <channel site="sky.com" site_id="GB#3632" lang="en" xmltv_id="TVWarehouse.uk@SD">TV Warehouse</channel>
-  <channel site="sky.com" site_id="GB#2303" lang="en" xmltv_id="UAlibi.uk@SD">U&Alibi</channel>
   <channel site="sky.com" site_id="GB#3608" lang="en" xmltv_id="UtsavBharat.uk@SD">Utsav Bharat</channel>
   <channel site="sky.com" site_id="GB#1771" lang="en" xmltv_id="UtsavPlus.uk@SD">Utsav Plus</channel>
-  <channel site="sky.com" site_id="GB#2617" lang="en" xmltv_id="UW.uk@SD">U&W</channel>
 </channels>
