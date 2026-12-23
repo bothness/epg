@@ -60,8 +60,6 @@
   <channel site="mytelly.co.uk" site_id="1776/bbc-one-scotland-hd" lang="en" xmltv_id="BBCOne.uk@ScotlandHD">BBC One Scotland HD</channel>
   <channel site="mytelly.co.uk" site_id="1782/bbc-two-hd" lang="en" xmltv_id="BBCTwo.uk@HD">BBC Two HD</channel>
   <channel site="mytelly.co.uk" site_id="1803/utsav-bharat" lang="en" xmltv_id="UtsavBharat.uk@SD">Utsav Bharat</channel>
-  <channel site="mytelly.co.uk" site_id="1849/cbbc-hd" lang="en" xmltv_id="CBBC.uk@HD">CBBC HD</channel>
-  <channel site="mytelly.co.uk" site_id="1850/cbeebies-hd" lang="en" xmltv_id="CBeebies.uk@HD">CBeebies HD</channel>
   <channel site="mytelly.co.uk" site_id="1915/now-80s" lang="en" xmltv_id="Now80s.uk@SD">NOW 80s</channel>
   <channel site="mytelly.co.uk" site_id="1917/now-70s" lang="en" xmltv_id="Now70s.uk@SD">NOW 70s</channel>
   <channel site="mytelly.co.uk" site_id="1977/now-rock" lang="en" xmltv_id="NOWRock.uk@SD">NOW Rock</channel>
@@ -104,8 +102,6 @@
   <channel site="sky.com" site_id="GB#5609" lang="en" xmltv_id="Boomerang.uk@SD">Boomerang</channel>
   <channel site="sky.com" site_id="GB#1371" lang="en" xmltv_id="Cartoonito.uk@SD">Cartoonito</channel>
   <channel site="sky.com" site_id="GB#5601" lang="en" xmltv_id="CartoonNetwork.uk@SD">Cartoon Netwrk</channel>
-  <channel site="sky.com" site_id="GB#2078" lang="en" xmltv_id="CBBC.uk@HD">CBBC HD</channel>
-  <channel site="sky.com" site_id="GB#2088" lang="en" xmltv_id="CBeebies.uk@HD">CBeebies HD</channel>
   <channel site="sky.com" site_id="GB#3815" lang="en" xmltv_id="ChannelS.uk@SD">CHSTV</channel>
   <channel site="sky.com" site_id="GB#2510" lang="en" xmltv_id="ComedyCentral.uk@SD">ComedyCentral</channel>
   <channel site="sky.com" site_id="GB#1235" lang="en" xmltv_id="DeenTV.uk@SD">Deen TV</channel>
@@ -113,7 +109,6 @@
   <channel site="sky.com" site_id="GB#3618" lang="en" xmltv_id="DMAX.uk@UK">DMAX</channel>
   <channel site="sky.com" site_id="GB#4404" lang="en" xmltv_id="FaithWorldTV.uk@SD">Faith World TV</channel>
   <channel site="sky.com" site_id="GB#1196" lang="en" xmltv_id="GBNews.uk@SD">GB News HD</channel>
-  <channel site="sky.com" site_id="GB#3105" lang="en" xmltv_id="GODTV.uk@SD">GOD Channel</channel>
   <channel site="sky.com" site_id="GB#3709" lang="en" xmltv_id="GREATmovies.uk@UK">Great! Mystery</channel>
   <channel site="sky.com" site_id="GB#3643" lang="en" xmltv_id="GREATromance.uk@UK">Great! Romance</channel>
   <channel site="sky.com" site_id="GB#3214" lang="en" xmltv_id="IslamChannel.uk@SD">Islam Channel</channel>
